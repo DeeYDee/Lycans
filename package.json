@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/DeeYDee/Lycans#readme",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.16.0",
     "@electric-sql/pglite": "^0.6.1",
     "bcryptjs": "^3.0.3",
     "drizzle-orm": "^0.45.4",
